@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 const ParkingSlot = require("../model/ParkingSlot"); // Adjust the path if needed
 
-const MONGO_URI = "mongodb+srv://shubhnpatel:tG1VK7wldaK245Ud@cluster0.ikbi5.mongodb.net/"; // Replace with your MongoDB URL
+const MONGO_URI = ""; // Replace with your MongoDB URL
 
 async function seedParkingSlots() {
     try {

@@ -1,0 +1,47 @@
+# Node modules (frontend + backend)
+node_modules/
+smart-parking-backend/node_modules/
+react-tailwind-css-starter-pack/node_modules/
+
+# Build output
+build/
+dist/
+smart-parking-backend/build/
+react-tailwind-css-starter-pack/build/
+
+# Environment variables
+.env
+smart-parking-backend/.env
+react-tailwind-css-starter-pack/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE/editor-specific
+.vscode/
+.idea/
+
+# Test coverage reports
+coverage/
+
+# System files
+*.swp
+
+# Cache
+.cache/
+.next/
+out/
+
+# Lock files (optional, depending on workflow)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Git conflicts
+*.orig
